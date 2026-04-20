@@ -1,0 +1,5 @@
+feature_a=enabled
+feature_b=disabled
+max_connections=100
+log_level=info
+vscode_test=working 

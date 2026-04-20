@@ -1,0 +1,15 @@
+# Docksmith sample application
+# Uses all 6 required instructions: FROM, WORKDIR, ENV, COPY, RUN, CMD
+
+FROM alpine:3.18
+
+WORKDIR /app
+
+ENV GREETING=Hello
+ENV APP_VERSION=1.0
+
+COPY . /app
+
+RUN chmod +x /app/app.sh && echo "Build complete" > /app/built_at.txt
+
+CMD ["/bin/sh", "/app/app.sh"]
